@@ -48,7 +48,7 @@ window.CONFIG = {
   // A carta longa (abre pela estrela)
   carta: {
     paragrafos: [
-      "Escrevo esta carta escondida, enquanto você acha que eu estou só mexendo no celular. Eu queria que o nosso primeiro Natal tivesse uma coisa que fosse só nossa.",
+      "Escrevo esta carta especial porque este é o nosso primeiro Natal, e eu queria que ele tivesse uma coisa que fosse só nossa.",
       "Parece que foi ontem aquele 14 de abril. Eu não imaginava que, poucos meses depois, você já seria a pessoa com quem eu mais quero dividir tudo.",
       "Desde então vieram encontros, risadas, alguns dias difíceis e muitos dias bons. Em todos eles, o melhor lugar foi do seu lado.",
       "Que este seja o primeiro de muitos Natais, com a nossa árvore cada vez mais cheia de lembranças.",
